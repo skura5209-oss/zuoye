@@ -1,0 +1,1647 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "modified_at": "2026-07-22T01:59:53Z",
+      "creator_application": "Typora",
+      "producer_application": "Typora, Electron",
+      "page_count": 6,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "flash",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 596,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 596,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 596,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 596,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 596,
+          "height_pt": 843
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.125,
+            0.045,
+            0.338,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1-Docker的安装"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.125,
+            0.084,
+            0.302,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.1 认识Docker"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.125,
+            0.12,
+            0.503,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.125,
+                0.12,
+                0.503,
+                0.346
+              ],
+              "image_path": "images/page_0_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.125,
+            0.362,
+            0.863,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "logo是一个巨鲸，它上面托运了很多集装箱，鲸鱼就是一艘货轮，相当于是一个平台，鲸鱼上面的集装箱就是容器。集装箱容器里面装的就是各种东西，相当于不同的项目，而且集装箱与集装箱之间没有任何联系，它们是相互隔离的。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.177,
+            0.476,
+            0.813,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Docker 是一个开源的应用容器引擎，让开发者可以打包他们的应用以及依赖包到一个可移植的容"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.125,
+            0.512,
+            0.867,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "器中，然后发布到任何流行的 Linux 机器上。Docker是一个重新定义了程序开发测试、交付和部署过程的开放平台，Docker则可以称为构建一次，到处运行，这就是Docker提出的\"Build once，Run anywhere\"。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.193,
+            0.595,
+            0.373,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "仓库镜像容器之间的关系鲸鱼 —— docker"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.176,
+            0.65,
+            0.339,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "集装箱 —— container"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.155,
+            0.678,
+            0.401,
+            0.693
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "container 是来自于 image 模板！"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.193,
+            0.706,
+            0.636,
+            0.722
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "可以简单理解为: 镜像image就是类， 容器container就是对象"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.125,
+            0.751,
+            0.875,
+            0.856
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.125,
+                0.751,
+                0.875,
+                0.856
+              ],
+              "image_path": "images/page_0_image_10.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.125,
+            0.034,
+            0.472,
+            0.057
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.2 配置 Docker Desktop 环境"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.125,
+            0.071,
+            0.869,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "因为docker desktop 是可以部署在windows 上来运行docker的应用服务的，其基于windows 的 Hyper-V服务和WSL2内核的Windows上创建一个子系统（linux）,从而实现其在windows上运行docker。所以电脑上需要开启Hyper-V服务，和安装WSL2。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.125,
+            0.136,
+            0.854,
+            0.169
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "开启Hyper-V 服务:控制面板—程序—程序和功能—启动或关闭Windows功能中勾选【Hyper-V】和【容器】选项。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.125,
+            0.182,
+            0.289,
+            0.197
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "配置完毕后，重启电脑"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.125,
+            0.21,
+            0.19,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "参考资料"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.125,
+            0.237,
+            0.634,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://blog.csdn.net/GoodburghCottage/article/details/131413312",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://blog.csdn.net/GoodburghCottage/article/details/131413312"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.125,
+            0.292,
+            0.265,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2-基本操作2.1 镜像加速"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.125,
+            0.369,
+            0.591,
+            0.384
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://cr.console.aliyun.com/cn-hangzhou/instances/mirrors",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://cr.console.aliyun.com/cn-hangzhou/instances/mirrors"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "code",
+          "index": 8,
+          "bbox": [
+            0.129,
+            0.4,
+            0.871,
+            0.663
+          ],
+          "content": [
+            {
+              "type": "code_body",
+              "index": 8,
+              "bbox": [
+                0.129,
+                0.4,
+                0.871,
+                0.663
+              ],
+              "content": "{\n  \"builder\": {\n    \"gc\": {\n      \"defaultKeepStorage\": \"20GB\",\n      \"enabled\": true\n    }\n  },\n  \"experimental\": false,\n  \"features\": {\n    \"buildkit\": true\n  },\n  \"registry-mirrors\": [\n    \"https://xxxx.mirror.aliyuncs.com\"\n  ]\n}"
+            }
+          ],
+          "sub_type": "code",
+          "guess_lang": "txt"
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.125,
+            0.678,
+            0.185,
+            0.693
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.2 地址"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.163,
+            0.706,
+            0.856,
+            0.739
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Docker Hub 的官方唯一地址是:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://hub.docker.com/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://hub.docker.com/",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "。这是全球最大的公共容器镜像仓库，由 Docker 公司官方维护，所有标准的 "
+            },
+            {
+              "type": "text",
+              "content": "docker pull",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 命令默认都从这里拉取镜像。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.163,
+            0.75,
+            0.872,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "其他的",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "text",
+              "content": "是一个第三方镜像加速站",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "。它的出现，主要是因为在国内网络环境下，直接访问 Docker Hub 官方源可能会速度较慢或连接不稳定。因此，会有个人或组织架设这类镜像代理服务来帮助加速。但这类第三方站点"
+            },
+            {
+              "type": "text",
+              "content": "并非官方服务",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "，其稳定性和可用性无法保证。有些列表已将其标记为“测试不可用”或“已失效”。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.125,
+            0.835,
+            0.265,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.2 拉取镜像"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.125,
+            0.873,
+            0.341,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "管理员身份打开PowerShell，"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.125,
+            0.9,
+            0.354,
+            0.916
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "python:3.9.19-slim-bookworm"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.201,
+            0.928,
+            0.525,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "只包含最基本的 Python 运行环境，体积小巧"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.163,
+            0.035,
+            0.555,
+            0.093
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "没有额外的 SSH 服务或开发工具适合作为基础镜像，自己按需安装依赖用途:运行 Python 脚本、Web 应用等纯 Python 任务"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.141,
+            0.118,
+            0.487,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker pull 镜像名docker pull python:3.9.19-slim-bookworm"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.125,
+            0.199,
+            0.265,
+            0.223
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.3 查找镜像"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.141,
+            0.248,
+            0.319,
+            0.258
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker search python"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.125,
+            0.282,
+            0.265,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.4 删除镜像"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.141,
+            0.33,
+            0.337,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker rmi hello-world"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.125,
+            0.392,
+            0.292,
+            0.455
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 容器的使用3.1 启动容器"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.141,
+            0.479,
+            0.319,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker run -it 镜像名"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.141,
+            0.524,
+            0.798,
+            0.568
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "# docker run -d -gps '\"device:0,1\"' -p 外部端口:容器端口 --name 容器名 镜像名docker run -d --gpus '\"device=0,1\"' -p 3366:22 --name dl05 10bca1a16560 docker run -d --gpus '\"device=0\"' -p 8801:22 --name student_1 6fa3d61689f2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.125,
+            0.622,
+            0.265,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.2 进入容器"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.141,
+            0.669,
+            0.2,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "进入容器"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.141,
+            0.686,
+            0.736,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "在使用 -d 参数时，容器启动后会进入后台。此时想要进入容器，可以通过以下指令进入:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.141,
+            0.703,
+            0.257,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker attach"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.141,
+            0.719,
+            0.855,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker exec:推荐大家使用 docker exec 命令，因为此命令会退出容器终端，但不会导致容器的停止。docker exec -it 容器id"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.141,
+            0.78,
+            0.39,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker run -itd 镜像名/镜像id docker run -itd 196d79f7c614"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.141,
+            0.872,
+            0.247,
+            0.884
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "# 端口启动容器"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.141,
+            0.89,
+            0.612,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker run -it --name pytorch -p 8866:22 26551f1051e7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.125,
+            0.034,
+            0.185,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ssh进入"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.141,
+            0.076,
+            0.585,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PS C:\\WINDOWS\\system32> ssh root@127.0.0.1 -p 8866"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.125,
+            0.139,
+            0.265,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.3 停止容器"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.141,
+            0.187,
+            0.357,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker stop [容器名称或ID]"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.125,
+            0.252,
+            0.265,
+            0.276
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.4 删除容器"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.141,
+            0.3,
+            0.339,
+            0.311
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker rm [容器名称或ID]"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.125,
+            0.365,
+            0.51,
+            0.388
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.5 将容器打包将其导出为一个镜像"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.125,
+            0.402,
+            0.518,
+            0.417
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "以便在其他地方部署或分享。以下是一个简单的步骤:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.145,
+            0.43,
+            0.646,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. "
+            },
+            {
+              "type": "text",
+              "content": "停止容器",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": 如果容器正在运行，首先停止它。您可以使用以下命令:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.179,
+            0.47,
+            0.395,
+            0.481
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker stop [容器名称或ID]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.145,
+            0.506,
+            0.867,
+            0.54
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. "
+            },
+            {
+              "type": "text",
+              "content": "保存容器状态为镜像",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": 使用 "
+            },
+            {
+              "type": "text",
+              "content": "docker commit",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 命令将容器的当前状态保存为一个新的镜像。假设您的容器名称是 "
+            },
+            {
+              "type": "text",
+              "content": "my_container",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " ，您可以使用以下命令:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.179,
+            0.567,
+            0.525,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker commit my_container my_image:tag"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.163,
+            0.602,
+            0.635,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "其中 "
+            },
+            {
+              "type": "text",
+              "content": "my_image",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 是您为镜像指定的名称， tag 是镜像的版本标签。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.145,
+            0.627,
+            0.686,
+            0.642
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. "
+            },
+            {
+              "type": "text",
+              "content": "导出镜像为文件",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": 使用 "
+            },
+            {
+              "type": "text",
+              "content": "docker save",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 命令将镜像保存为一个文件。例如:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.125,
+            0.704,
+            0.714,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "这将创建一个名为 "
+            },
+            {
+              "type": "text",
+              "content": "my_image.tar",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 的文件，其中包含您的镜像。现在，您可以将 "
+            },
+            {
+              "type": "text",
+              "content": "my_image.tar",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 文件分享给其他人，或者在其他地方部署该镜像。要在另一台计算机上导入并运行该镜像，您可以使用 "
+            },
+            {
+              "type": "text",
+              "content": "docker load",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 命令:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.125,
+            0.838,
+            0.485,
+            0.853
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "然后，您可以像运行任何其他镜像一样启动容器:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.125,
+            0.915,
+            0.457,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "这将在新的Docker容器中运行您打包的镜像。"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 17,
+          "bbox": [
+            0.179,
+            0.669,
+            0.534,
+            0.68
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker save -o my_image.tar my_image:tag"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 18,
+          "bbox": [
+            0.141,
+            0.803,
+            0.381,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker load -i my_image.tar"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 19,
+          "bbox": [
+            0.141,
+            0.879,
+            0.372,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker run -d my_image:tag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.125,
+            0.031,
+            0.55,
+            0.094
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4 推送本地镜像到阿里云镜像服务4.1 注册"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.125,
+            0.108,
+            0.591,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://cr.console.aliyun.com/cn-hangzhou/instances/mirrors",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://cr.console.aliyun.com/cn-hangzhou/instances/mirrors"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.125,
+            0.138,
+            0.215,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.2 登录"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.141,
+            0.185,
+            0.845,
+            0.246
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "将镜像推送到Registry $ docker login --username=aliyun5577420248 registry.cn-hangzhou.aliyuncs.com $ docker tag [ImageId] registry.cn-hangzhou.aliyuncs.com/sunny_ai/dl:[镜像版本号] $ docker push registry.cn-hangzhou.aliyuncs.com/sunny_ai/dl:[镜像版本号]"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.125,
+            0.3,
+            0.24,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.3 打标签"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.141,
+            0.347,
+            0.827,
+            0.359
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker tag [ImageId] registry.cn-hangzhou.aliyuncs.com/sunny_ai/dl:[镜像版本号]"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.125,
+            0.382,
+            0.215,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.4 推送"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.141,
+            0.43,
+            0.765,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "$ docker push registry.cn-hangzhou.aliyuncs.com/sunny_ai/dl:[镜像版本号]"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.125,
+            0.494,
+            0.265,
+            0.518
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.5 拉取镜像"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.141,
+            0.542,
+            0.748,
+            0.553
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "docker pull registry.cn-hangzhou.aliyuncs.com/sunny_ai/dl:[镜像版本号]"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.125,
+            0.604,
+            0.289,
+            0.668
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5 目录挂载5.1 解决的问题"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.125,
+            0.681,
+            0.875,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "在 Docker 中，目录挂载是指将主机的文件系统目录挂载到容器中的特定路径上。这种做法可以解决以下几个问题:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.145,
+            0.728,
+            0.866,
+            0.78
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. "
+            },
+            {
+              "type": "text",
+              "content": "数据持久性:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 默认情况下，Docker 容器中的文件系统是临时的，容器停止后，其中的数据会丢失。通过目录挂载，可以将主机上的目录挂载到容器中，使得容器中的数据在容器停止后仍然存在于主机上，从而实现数据的持久化存储。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.145,
+            0.789,
+            0.871,
+            0.823
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. "
+            },
+            {
+              "type": "text",
+              "content": "容器间数据共享:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 在多个容器之间共享数据是很常见的需求。通过将主机上的目录挂载到多个容器中，可以实现容器间的数据共享，使得它们可以访问同一个数据源，方便了容器间的通信和协作。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.145,
+            0.832,
+            0.866,
+            0.884
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. "
+            },
+            {
+              "type": "text",
+              "content": "配置文件的更新:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 有时候需要在容器运行时更新配置文件或其他静态文件，而不希望重新构建镜像。通过目录挂载，可以将主机上的目录挂载到容器中，从而可以在容器运行时直接修改主机上的文件，实现配置文件的动态更新。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.145,
+            0.893,
+            0.871,
+            0.927
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. "
+            },
+            {
+              "type": "text",
+              "content": "开发和调试:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 在开发过程中，需要频繁地修改代码和文件，并在容器中测试。通过目录挂载，可以将本地开发环境中的代码目录挂载到容器中，实时反映代码变化，方便开发和调试。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": false,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}
